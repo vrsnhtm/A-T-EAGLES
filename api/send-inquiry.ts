@@ -42,7 +42,7 @@ function withFirmSenderName(from: string): string {
 }
 
 const FIRM_NAME = "A & T Eagles";
-const FIRM_PHONE = "+63 928 350 6526";
+const FIRM_PHONE = "+63 956 685 4640";
 const FIRM_ADDRESS =
   "264 Gov. Pascual Ave, Catmon, Malabon, Metro Manila";
 
