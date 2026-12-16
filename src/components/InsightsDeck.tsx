@@ -303,6 +303,36 @@ const SLIDES: InsightSlide[] = [
     image: "/images/insights/09-we-handle-the-paperwork.jpg",
     alt: "Infographic: we handle the paperwork, you focus on growing your business — services from A & T Eagles",
   },
+  {
+    id: "flyer-quick-facts-1",
+    kicker: "Quick Kaalaman",
+    title: "Think accounting is only about filing taxes? Think again!",
+    summary:
+      "Accounting is more than BIR returns. It is how you see the real numbers behind your business and make informed decisions all year round.",
+    takeaways: [
+      "Accounting covers more than tax filing",
+      "Use your numbers to guide business decisions",
+      "Ask us what your books can tell you",
+    ],
+    ctaLabel: "Ask us about your books",
+    image: "/images/insights/10-quick-facts-filing-taxes.jpg",
+    alt: "Infographic: Quick Kaalaman — think accounting is only about filing taxes? Think again!",
+  },
+  {
+    id: "flyer-quick-facts-2",
+    kicker: "Quick Kaalaman",
+    title: "Proper accounting helps you monitor expenses, manage cash flow and make better decisions",
+    summary:
+      "Proper accounting shows where your money goes, what you can afford and what to do next. Do not let accounting mistakes affect your business.",
+    takeaways: [
+      "Monitor your expenses",
+      "Manage your cash flow",
+      "Make better business decisions",
+    ],
+    ctaLabel: "Get your books in order",
+    image: "/images/insights/11-quick-facts-proper-accounting.jpg",
+    alt: "Infographic: Quick Kaalaman — proper accounting helps business owners monitor expenses, manage cash flow and make better decisions",
+  },
 ];
 
 const PAIN_POINTS = [
@@ -429,7 +459,7 @@ export default function InsightsDeck() {
     <section id="insights" className="border-y border-navy/10 bg-white py-16 sm:py-20">
       <div className="container-page">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="eyebrow">Business Insights Series · 18 slides</p>
+          <p className="eyebrow">Business Insights Series · 20 slides</p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-navy sm:text-4xl">
             A 60-second business check-up for growing companies.
           </h2>
