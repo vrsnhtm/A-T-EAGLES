@@ -27,8 +27,145 @@ type InsightSlide = {
  * Artwork lives in /public/images/insights/ — swap a file to change a slide.
  */
 const SLIDES: InsightSlide[] = [
+  /* Original Business Insights slides */
+{
+    id: "bookkeeping",
+    kicker: "Compliance 101",
+    title: "Bookkeeping is the foundation every filing stands on",
+    summary:
+      "Clean records are not paperwork — they are the evidence behind every BIR return, loan application and investor conversation. Startups that keep books from day one spend less on catch-up work later.",
+    takeaways: [
+      "Stay compliant with BIR and local requirements",
+      "Always know your real cash flow",
+      "Be ready for taxes, audits and financing",
+    ],
+    ctaLabel: "Start with monthly bookkeeping",
+    image: "/images/insights/01-bookkeeping-tips.webp",
+    alt: "Infographic: why bookkeeping matters for startups and SMEs, with five compliance tips",
+  },
   {
-    id: "year-end",
+    id: "services",
+    kicker: "One partner",
+    title: "Accounting and tax handled by one team, not three",
+    summary:
+      "Bookkeeping, BIR schedules, payroll and advisory pull on the same numbers. Keeping them with one team removes the hand-offs where deadlines and reconciliations usually slip.",
+    takeaways: [
+      "Books of accounts set up and kept BIR-compliant",
+      "1601-C, 1601-E, 1603, 1604-CF, 0619-E, 1701 and 1702 prepared",
+      "VAT and withholding reconciled before filing",
+    ],
+    ctaLabel: "See the full service list",
+    image: "/images/insights/02-accounting-tax-services.webp",
+    alt: "Infographic: A&T Eagles accounting and tax services, who they serve, and contact details",
+  },
+  {
+    id: "registration",
+    kicker: "Feature Friday",
+    title: "BIR complete registration, without the queue",
+    summary:
+      "New business, branch or new tax type — registration is the step where most owners lose a week to queues and re-submissions. We prepare the requirements, file them, and hand you the certificates and books ready to use.",
+    takeaways: [
+      "TIN application and business name registration",
+      "Authority to Print (ATP) and registration of books of accounts",
+      "BIR Forms 1901 and 0605, plus other related requirements",
+    ],
+    ctaLabel: "Register my business with the BIR",
+    image: "/images/insights/08-bir-registration.webp",
+    alt: "Infographic: Feature Friday — BIR complete registration, with the inclusions listed",
+  },
+  {
+    id: "dti-fees",
+    kicker: "Business Bytes",
+    title: "Your DTI business name fee depends on how far it reaches",
+    summary:
+      "Registering a business name is priced by territorial scope, and the choice is easy to get wrong: pay for national coverage when you only trade in one city and the extra cost buys nothing. Here is the fee ladder so you can budget before you file.",
+    takeaways: [
+      "Barangay ₱200 · City or municipality ₱500",
+      "Regional ₱1,000 · National ₱2,000",
+      "A ₱30 documentary stamp tax is required on top",
+    ],
+    ctaLabel: "Register my business name",
+    image: "/images/insights/09-dti-registration-fees.webp",
+    alt: "Infographic: Business Bytes — DTI business name registration fees by barangay, city, regional and national scope",
+  },
+  {
+    id: "retention",
+    kicker: "Retention strategy",
+    title: "Your next client is probably already on your list",
+    summary:
+      "Chasing new business while neglecting existing customers is the most common growth mistake we see. Retention is cheaper than acquisition — and it compounds.",
+    takeaways: [
+      "Follow up with a check-in, not just an invoice",
+      "Give loyal clients service that feels personal",
+      "Give them a reason to stay, not just a price",
+    ],
+    ctaLabel: "Talk about your client retention",
+    image: "/images/insights/03-retaining-existing-clients.webp",
+    alt: "Infographic: common business mistakes to avoid when neglecting existing customers",
+  },
+  {
+    id: "alignment",
+    kicker: "Growth operations",
+    title: "Sales and marketing work best as one team",
+    summary:
+      "When the two sides compete, leads leak, messaging drifts and budget is spent twice. Shared targets and a clear handoff turn the same spend into booked consultations.",
+    takeaways: [
+      "Define shared targets instead of separate scoreboards",
+      "Agree a clear lead handoff process",
+      "Use one consistent message across every channel",
+    ],
+    ctaLabel: "Review your growth process",
+    image: "/images/insights/04-sales-marketing-alignment.webp",
+    alt: "Infographic: common business mistakes to avoid when sales and marketing work as competitors",
+  },
+  {
+    id: "tax",
+    kicker: "Tax risk",
+    title: "Small tax mistakes become expensive penalties",
+    summary:
+      "Interest and compromise penalties usually start with a missed registration update or a reconciliation left until the deadline. Compliance is a routine, not a year-end scramble.",
+    takeaways: [
+      "Keep business and tax registration current",
+      "File and pay on time, every period",
+      "Reconcile sales, expenses and bank records monthly",
+    ],
+    ctaLabel: "Get a compliance review",
+    image: "/images/insights/05-avoid-tax-issues.webp",
+    alt: "Infographic: Tax Tips Tuesday — how to avoid small business tax issues in the Philippines",
+  },
+  {
+    id: "client-success",
+    kicker: "Client-first mindset",
+    title: "A strong business grows the right way",
+    summary:
+      "Growth that ignores the client experience is just volume. The firms that last ask a better question: what else can we do to help this business succeed?",
+    takeaways: [
+      "Measure success by client outcomes, not billings",
+      "Build partnerships on trust and service",
+      "Turn one engagement into a long-term relationship",
+    ],
+    ctaLabel: "Tell us what your business needs",
+    image: "/images/insights/06-client-success-reflection.webp",
+    alt: "Infographic: Weekly Business Reflection — what more can we do for our clients",
+  },
+  {
+    id: "capital",
+    kicker: "Cash & capital",
+    title: "Strengthen capitalization before you need it",
+    summary:
+      "Working capital is built in ordinary months: reinvesting part of the profit, collecting on time, and keeping personal and business money separate. Financing is easier when the books already prove the story.",
+    takeaways: [
+      "Reinvest a share of profits instead of withdrawing everything",
+      "Tighten collections and control unnecessary spending",
+      "Keep bookkeeping current so lenders can see the real numbers",
+    ],
+    ctaLabel: "Plan your capital strategy",
+    image: "/images/insights/07-improve-capitalization.webp",
+    alt: "Infographic: Business Bytes — how to improve business capitalization, in Filipino",
+  },
+  /* A&T Eagles service flyers */
+{
+    id: "flyer-year-end",
     kicker: "Year-End Checklist",
     title: "Year-end tax checklist for small business owners",
     summary:
@@ -45,7 +182,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: year-end tax checklist for small business owners from A & T Eagles",
   },
   {
-    id: "bookkeeping",
+    id: "flyer-bookkeeping",
     kicker: "Bookkeeping",
     title: "Why bookkeeping matters for startups and SMEs",
     summary:
@@ -61,7 +198,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: why bookkeeping matters for startups and SMEs, with five reasons from A & T Eagles",
   },
   {
-    id: "professional-services",
+    id: "flyer-professional-services",
     kicker: "Professional Accounting",
     title: "Professional accounting and BIR tax support",
     summary:
@@ -76,7 +213,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: professional accounting services with accounting and BIR tax support from A & T Eagles",
   },
   {
-    id: "services",
+    id: "flyer-services",
     kicker: "Accounting & Tax",
     title: "Accounting and tax services under one team",
     summary:
@@ -92,7 +229,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: A & T Eagles accounting and tax services, who they serve, and contact details",
   },
   {
-    id: "registration",
+    id: "flyer-registration",
     kicker: "New Business",
     title: "Starting a new business? We process your permits from start to finish",
     summary:
@@ -106,7 +243,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: starting a new business — complete permits for sole proprietorship and corporations or OPC",
   },
   {
-    id: "afs",
+    id: "flyer-afs",
     kicker: "Financial Reporting",
     title: "Audited financial statements and ITR/AFS",
     summary:
@@ -121,7 +258,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: audited financial statements and ITR/AFS services from A & T Eagles",
   },
   {
-    id: "hr-compliance",
+    id: "flyer-hr-compliance",
     kicker: "HR & DOLE",
     title: "Streamline your HR and DOLE compliance",
     summary:
@@ -136,7 +273,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: streamline your HR and DOLE compliance with monthly HR retainer support",
   },
   {
-    id: "trusted-consultancy",
+    id: "flyer-trusted-consultancy",
     kicker: "Why A & T Eagles",
     title: "Trusted consultancy for SMEs and corporations",
     summary:
@@ -151,7 +288,7 @@ const SLIDES: InsightSlide[] = [
     alt: "Infographic: trusted consultancy for SMEs and corporations from A & T Eagles",
   },
   {
-    id: "paperwork",
+    id: "flyer-paperwork",
     kicker: "One Trusted Partner",
     title: "We handle the paperwork. You focus on growing your business.",
     summary:
@@ -292,7 +429,7 @@ export default function InsightsDeck() {
     <section id="insights" className="border-y border-navy/10 bg-white py-16 sm:py-20">
       <div className="container-page">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="eyebrow">Business Insights Series · 9 slides</p>
+          <p className="eyebrow">Business Insights Series · 18 slides</p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-navy sm:text-4xl">
             A 60-second business check-up for growing companies.
           </h2>
@@ -332,8 +469,6 @@ export default function InsightsDeck() {
                   loading={index === 0 ? "eager" : "lazy"}
                   decoding="async"
                   className="h-auto w-full animate-fade-up object-cover"
-                  width={940}
-                  height={788}
                 />
               </div>
               <span className="absolute left-7 top-7 rounded-full bg-navy/90 px-3 py-1 text-[11px] font-semibold tracking-wide text-white sm:left-9 sm:top-9">
